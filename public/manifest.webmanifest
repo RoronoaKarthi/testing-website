@@ -1,0 +1,16 @@
+{
+  "name": "Drizz — Live Weather Forecasting",
+  "short_name": "Drizz",
+  "description": "Live temperature, hourly outlooks, and a 7-day forecast for anywhere on earth.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#12141b",
+  "theme_color": "#12141b",
+  "icons": [
+    { "src": "icons/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "icons/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "icons/icon-512-maskable.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}
