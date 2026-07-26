@@ -1,11 +1,12 @@
 import { useEffect, useRef, useState } from 'react'
 import { motion, AnimatePresence } from 'framer-motion'
 
+const base = import.meta.env.BASE_URL || '/'
 const CLIPS = [
-  { src: '/videos/rain-wood.mp4', label: 'Rain on the deck' },
-  { src: '/videos/blue-sky.mp4', label: 'Clear sky, drifting clouds' },
-  { src: '/videos/seashore.mp4', label: 'Seashore, incoming tide' },
-  { src: '/videos/rain-raindrops.mp4', label: 'Rain, up close' },
+  { src: `${base}videos/rain-wood.mp4`, label: 'Rain on the deck' },
+  { src: `${base}videos/blue-sky.mp4`, label: 'Clear sky, drifting clouds' },
+  { src: `${base}videos/seashore.mp4`, label: 'Seashore, incoming tide' },
+  { src: `${base}videos/rain-raindrops.mp4`, label: 'Rain, up close' },
 ]
 
 export default function HeroBackground() {
